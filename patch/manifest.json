@@ -1,0 +1,13 @@
+{
+  "app_version": "1.0.0",
+  "min_app_version": "1.0.0",
+  "patch_version": 1,
+  "notes": "Dummy hot-patch smoke test (changes Settings title to verify remote patch pipeline).",
+  "files": {
+    "data/i18n/ui.csv": {
+      "sha256": "24687b18aee936112210a0283c116b03c46995b9c440432d65203399aa23bc60",
+      "size": 116,
+      "url": "files/data/i18n/ui.csv"
+    }
+  }
+}
